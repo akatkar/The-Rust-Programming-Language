@@ -1,0 +1,18 @@
+# Rust / Cargo
+target/
+
+# IDE & Editors
+.idea/
+.zed/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Environment & local artifacts
+.env
+.env.*
+*.log
+
+# OS
+.DS_Store

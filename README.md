@@ -13,7 +13,7 @@ My exercises and notes while studying [The Rust Programming Language](https://do
 - [x] **Chapter 3 — Common Programming Concepts**
   - [x] `ex01-variables` — Variables and Mutability
 
-- [ ] **Chapter 4 — Understanding Ownership**
+- [x] **Chapter 4 — Understanding Ownership**
 
 - [x] **Chapter 5 — Using Structs to Structure Related Data**
   - [x] `ex01-structs` — Structs
@@ -30,15 +30,15 @@ My exercises and notes while studying [The Rust Programming Language](https://do
   - [x] `ex02-strings` — Strings
   - [x] `ex03-hashmaps` — Hash Maps
 
-- [ ] **Chapter 9 — Error Handling** *(In Progress)*
+- [x] **Chapter 9 — Error Handling**
 
-- [ ] **Chapter 10 — Generic Types, Traits, and Lifetimes**
+- [x] **Chapter 10 — Generic Types, Traits, and Lifetimes**
 
-- [ ] **Chapter 11 — Writing Automated Tests**
+- [x] **Chapter 11 — Writing Automated Tests**
 
-- [ ] **Chapter 12 — An I/O Project: Building a Command Line Program**
+- [x] **Chapter 12 — An I/O Project: Building a Command Line Program**
 
-- [ ] **Chapter 13 — Functional Language Features: Iterators and Closures**
+- [ ] **Chapter 13 — Functional Language Features: Iterators and Closures** *(In Progress)*
 
 - [ ] **Chapter 14 — More about Cargo and Crates.io**
 
